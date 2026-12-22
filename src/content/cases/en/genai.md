@@ -4,16 +4,17 @@ group: featured
 theme: AI UX
 title: GenAI UX & Design Automation
 subtitle: SmartThings Pro × AI
-summary: AI in SmartThings Pro — one conversation for a complex B2B solution — and design automated from PRD to Figma UI guide.
+cardSummary: AI chatbot launched for building operators
+summary: I designed the chatbot now sold with SmartThings Pro. Operators can control devices by chat. I’m now building a tool to generate Figma UI guides.
 period: 2026.01 – present
-role: GenAI UX lead; planning and building AI design automation
-note: Confidential, ongoing work — shown as concept images only, never real screens or data.
+role: Chatbot UX lead, solution architecture and design automation
+note: Confidential work in progress. All screens and data are illustrative.
 status:
   inProgress: true
   confidential: true
 coverVisual: genai-hero
 background:
-  problem: A feature-rich, complex B2B management solution had to become easy for anyone to use, and repetitive UI-guide production had to shrink.
+  problem: Operators had to learn complex menus. Designers had to rebuild UI guides every time product requirements changed.
   context:
     - title: Complex B2B features
       body: SmartThings Pro has many features for running buildings and spaces, so operators face a steep learning curve just to find and use what they need.
@@ -22,7 +23,7 @@ background:
     - title: Multilingual quality
       body: For a global solution, inconsistent terms and tone in automatic translation erode trust in the product.
 approach:
-  heading: Applying AI to both the experience and the way we work — not just as a feature
+  heading: Turning requests into actions and requirements into UI guides
   items:
     - title: GenAI chatbot — replace and extend features
       body: Designed the top-level solution architecture and conversational UI of a generative-AI chatbot that replaces and extends SmartThings Pro features through conversation.
@@ -34,7 +35,7 @@ approach:
       body: Led the adoption and operation of AI tools for the UX group (Gemini, ChatGPT, Claude, Midjourney, Firefly and more).
 design:
   - label: GenAI chatbot
-    heading: One conversation instead of hunting through menus
+    heading: Controlling devices and checking energy reports in chat
     visual:
       id: genai-chatbot
       diagram: genai-chatbot
@@ -65,11 +66,11 @@ design:
         body: Designed the mapping between PRD, design system and UI guide, making clear which components and tokens each feature definition leads to.
 impact:
   results:
-    - The AI chatbot sold as a supported SmartThings Pro feature (customer confidential)
-    - Set the direction and design principles for generative-AI B2B solution UX
-    - Driving design–development consistency and productivity by automating UI guides (in progress)
-    - Changed how the team works by adopting and running AI tools for the UX group
-    - This portfolio itself was designed and built with Claude — one design-token source feeds the web, PDF and Figma
+    - Samsung sold the chatbot I designed as a SmartThings Pro feature.
+    - I created a glossary and guidelines for tone and formatting across languages.
+    - I led AI tool adoption in the UX group and defined how product requirements map to design tokens.
+    - I’m building a tool that uses those rules to generate UI guides in Figma.
+    - I applied the same principle to this portfolio. The website, PDF and Figma exports share one set of design tokens.
 links:
   - label: SmartThings Pro — Samsung Business (official)
     url: https://www.samsung.com/sec/business/smartthingspro/

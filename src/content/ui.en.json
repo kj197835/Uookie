@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "KyungJun Lee — Principal UX Designer",
-    "description": "Designing with AI & for AI. Portfolio of KyungJun Lee, Principal UX Designer at Samsung Electronics leading GenAI UX, spatial IoT, Digital Twin and UX research.",
+    "description": "KyungJun Lee, Principal UX Designer at Samsung. Case studies on the SmartThings Pro AI chatbot, Samsung’s first digital twin and smart apartment setup.",
     "logotype": "Home"
   },
   "nav": {
@@ -32,7 +32,7 @@
   },
   "work": {
     "title": "Work",
-    "intro": "From engineer to Mobile UX, B2B research, spatial UX and now AI UX: 21 years of work, newest first. Each chapter builds on the one before.",
+    "intro": "Nine projects from 21 years at Samsung, including nine in software engineering and 12 in UX. Each case explains the problem, the decisions I made and what changed.",
     "viewAll": "View all work",
     "viewCase": "View case",
     "period": "Period",
@@ -42,7 +42,7 @@
     "background": "Context · Problem",
     "approach": "Role · Approach",
     "design": "Key Design",
-    "impact": "Impact",
+    "impact": "Results and rollout",
     "cover": "Cover",
     "allWork": "All work",
     "visualPending": "Image / diagram coming soon",
@@ -61,10 +61,10 @@
     "numbers": "Numbers",
     "selected": "Selected Work",
     "capabilities": "Capabilities",
-    "capabilitiesLead": "Four ways I work",
+    "capabilitiesLead": "Four design decisions and their results",
     "related": "Related cases",
     "career": "Career",
-    "careerLead": "From engineer to AI UX leader, 21 years",
+    "careerLead": "21 years at Samsung across engineering and UX",
     "recognition": "Recognition",
     "recognitionLead": "6+ global design awards",
     "patentsLine": "13+ granted patents & GUI designs · 5 pending",
@@ -80,7 +80,7 @@
   "about": {
     "title": "About",
     "story": "Story",
-    "storyLead": "Turning complex technology into experiences anyone can use",
+    "storyLead": "From connecting devices to leading product design",
     "timeline": "Career timeline",
     "earlier": "Earlier work",
     "tools": "Tools",

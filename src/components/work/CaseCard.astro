@@ -22,7 +22,7 @@ const href = localizePath(`/work/${caseSlug(entry)}`, lang);
   <h3 class="case-card__title">
     <a href={href}>{data.title}</a>
   </h3>
-  <p class="case-card__summary">{data.summary}</p>
+  <p class="case-card__summary">{data.cardSummary ?? data.summary}</p>
   <p class="case-card__period">{data.period}</p>
   <StatusBadges status={data.status} />
   {
@@ -49,6 +49,12 @@ const href = localizePath(`/work/${caseSlug(entry)}`, lang);
     border-radius: var(--radius-lg);
     background: var(--color-surface);
     transition: border-color 0.2s, transform 0.2s;
+  }
+
+  @media screen and (min-width: 1024px) {
+    .case-card {
+      padding-block: calc(16 * var(--px));
+    }
   }
 
   .case-card:hover,

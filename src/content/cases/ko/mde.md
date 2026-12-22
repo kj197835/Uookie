@@ -2,14 +2,14 @@
 order: 7
 group: earlier
 theme: Mobile UX
-title: MDE Effortless Connection · 연결성 · Voice UX
+title: 기기 간 연결과 음성 UX
 subtitle: 무선사업부 (MX)
-summary: SmartThings의 전신인 Samsung Connect를 중심으로, 기기가 늘수록 복잡해지는 연결을 누구나 쉽게 만드는 MX 첫 Multi Device Experience 콘셉트 'Effortless Connection'의 UX를 이끌었습니다.
+summary: 휴대폰으로 TV를 설정하고 액세서리를 한 번에 연결하는 UX를 이끌었습니다. 이 연결 방식은 CES 2018에서 소개됐고 삼성 모바일 전 제품에 적용됐습니다.
 coverVisual: mde-cover
 period: 2016.09 – 2018.09
-role: UX 리드 및 UX/UI 디자인
+role: 기기 간 연결 UX 리드, 자동 설정 및 음성 인터랙션 설계
 background:
-  problem: 기기가 늘어날수록 복잡해지는 기기 간 연결을, 누구나 쉽게 쓸 수 있게 만들어야 했습니다.
+  problem: 새 기기를 살 때마다 서로 다른 연결 방법을 배워야 했습니다. 이미 쓰는 휴대폰으로 처음 설정까지 마칠 수 있을까요?
   context:
     - title: 설정이 가장 큰 불만
       body: 웨어러블·오디오·IoT 제품이 늘면서, 사용자는 첫 연결(OOBE)과 설정 과정을 가장 불편하게 여겼습니다.
@@ -18,7 +18,7 @@ background:
     - title: 어려운 무선 기술
       body: Bluetooth, Wi-Fi, 핫스팟 같은 무선 기술은 설정 용어부터 사용자에게 낯섭니다.
 approach:
-  heading: Effortless Connection — Instant · Intuitive · Consistent
+  heading: 휴대폰과 삼성 계정으로 기기마다 반복하던 설정 줄이기
   items:
     - title: MDE Effortless Connection (2017.01–2018.01)
       body: MX 첫 Multi Device Experience 콘셉트의 UX를 리드했습니다. 폰으로 TV를 설정하고, 액세서리 상자를 열면 주변 갤럭시 기기가 감지해 원클릭으로 연결되는 자동 설정 UX를 설계했습니다. (특허 등록 — BLE Advertisement 기반 Adaptive Easy Pairing)
@@ -65,7 +65,7 @@ impact:
         title: 액세서리 자동 연결
         sub: 팝업 한 번으로 연결 완료
   results:
-    - CES 2018 MDE 첫 주제로 선정, 모든 삼성 모바일 제품에 적용
-    - "특허 등록: BLE Advertisement 기반 Adaptive Easy Pairing (US10911920 · EP3639538 · KR 10-2301386)"
-    - "특허 출원: 클라우드 정보를 이용한 Connection Switching (US 16/960,862)"
+    - ‘Effortless Connection’이 CES 2018의 첫 멀티 디바이스 경험 주제로 선정됐고 삼성 모바일 전 제품에 적용됐습니다.
+    - 주변 액세서리를 감지해 연결하는 기술로 미국·유럽·한국에서 특허를 등록했습니다(US10911920 · EP3639538 · KR 10-2301386).
+    - 클라우드에 저장한 정보로 연결 기기를 전환하는 기술은 미국에 특허를 출원했습니다(US 16/960,862).
 ---

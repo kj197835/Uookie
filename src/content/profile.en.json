@@ -12,7 +12,7 @@
     "Digital Twin",
     "UX Research"
   ],
-  "summary": "Principal UX Designer with 21 years at Samsung Electronics — 9 as a software engineer, 12 in UX — turning complex technology into experiences anyone can use. Now leading GenAI chatbot UX and AI-driven design automation. Built Samsung's first Digital Twin and spatial IoT products from 0 to 1, with 6+ global design awards and 13+ granted patents. Finds business opportunities through research and steps into the UX PM role when needed.",
+  "summary": "I led UX for the AI chatbot now sold with SmartThings Pro. As UX PM, I took Samsung’s first digital twin from concept to launch. In smart apartments, my research led to a simpler setup process. The share of households linking to SmartThings rose from 8% to 12%.",
   "numbers": [
     {
       "value": "21 yrs",
@@ -31,26 +31,26 @@
     },
     {
       "value": "130K+",
-      "label": "Smart-apartment households on SmartThings",
-      "note": "B2B Home IoT business"
+      "label": "Households on SmartThings",
+      "note": "Smart apartment program"
     },
     {
       "value": "8% → 12%",
-      "label": "SmartThings adoption after usability fixes",
-      "note": "Smart-apartment research"
+      "label": "Household connection rate",
+      "note": "Up 4 percentage points after UX changes"
     }
   ],
   "competencies": [
     {
-      "title": "AI UX & design automation",
-      "body": "Designed GenAI chatbot UX and architecture, now sold as a SmartThings Pro feature. Building PRD-to-Figma UI guide automation with Claude and Figma MCP, AI-ready tokens and AI translation guidelines.",
+      "title": "Conversational AI and design automation",
+      "body": "I designed the SmartThings Pro chatbot and its architecture. I’m now building a tool that turns product requirements into Figma UI guides.",
       "cases": [
         "genai"
       ]
     },
     {
-      "title": "Complex B2B spatial UX",
-      "body": "Turns 2D plans into 3D maps managing IoT, robots, ships, vehicles and occupancy. Samsung's first Digital Twin now runs Korea's first SmartScore Gold building.",
+      "title": "3D maps for homes and buildings",
+      "body": "I extended Map View from homes to buildings. Filters and occupancy maps help operators locate devices and see which rooms are in use.",
       "cases": [
         "interactive-view",
         "digital-twin",
@@ -58,16 +58,16 @@
       ]
     },
     {
-      "title": "UX research & business strategy",
-      "body": "Found B2B opportunities through Korea–US interviews, shadowing and home visits, growing to 130K+ households. As UX researcher, raised adoption from 8% to 12%.",
+      "title": "Research that opened a new market",
+      "body": "I identified who buys smart home systems in Korea and the US. The service I designed with Korean builders reached 130,000+ households.",
       "cases": [
         "b2b-iot-research",
         "apartment-research"
       ]
     },
     {
-      "title": "Engineering-driven innovation",
-      "body": "Nine years on protocols, GPS and Samsung's first eSIM. Form-factor UX shipped on Galaxy S8 and Fold, the first CES 2018 MDE theme, 13+ patents.",
+      "title": "Mobile UX tested in code",
+      "body": "I built Android prototypes to test new controls. My adaptive navigation bar was patented and shipped on the Galaxy S8.",
       "cases": [
         "engineer",
         "advanced-ux",
@@ -78,18 +78,18 @@
   "story": [
     {
       "period": "2005 – 2014",
-      "title": "Depth in technology, as an engineer",
-      "body": "Nine years building mobile protocols, system software and SIM/eSIM. Led Samsung's first eSIM with Sprint and verified in the field across the US, Europe and Asia."
+      "title": "Testing mobile networks in the field",
+      "body": "I tested mobile software and fixed connection issues in six countries. I later led Samsung’s first eSIM implementation with Sprint in the US."
     },
     {
       "period": "2014 – 2022",
-      "title": "The human view, in UX",
-      "body": "Moved to UX, covering concept, design and working prototypes on my own. Led the multi-device connection experience (MDE), then found B2B opportunities through Korea–US research and turned them into the smart-apartment business."
+      "title": "Finding where setup breaks down",
+      "body": "After moving into UX, I designed a way to set up a TV from a phone. In smart apartments, I studied how residents connected devices and simplified the initial setup."
     },
     {
       "period": "2023 – now",
-      "title": "0→1 and the AI shift, as a Principal",
-      "body": "Built spatial IoT solutions from 0 to 1 — SmartThings Map View, Samsung's first Digital Twin and SmartThings Pro Interactive View. Now leading GenAI chatbot UX and AI-driven design automation."
+      "title": "Deciding what to ship first",
+      "body": "I wrote the requirements and set priorities and timelines for Samsung’s first digital twin. I now lead conversational AI design for SmartThings Pro and design automation for the UX team."
     }
   ],
   "tools": [

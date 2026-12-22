@@ -4,9 +4,10 @@ group: featured
 theme: Spatial IoT
 title: SmartThings Pro Interactive View
 subtitle: 3D Floorplan 기반 B2B 공간 관리
-summary: 2D 건물 도면을 3D 맵으로 바꾸고, IoT·로봇·선박·자동차까지 한 공간 뷰에서 관리하는 SmartThings Pro의 대표 차별화 기능을 설계했습니다.
+cardSummary: 기기 위치와 재실 현황을 한 지도에 통합
+summary: SmartThings Pro의 핵심 기능인 Interactive View 설계를 이끌었습니다. 빌딩 운영자는 한 장의 3D 지도에서 기기 위치와 공간별 재실 현황을 함께 확인할 수 있습니다.
 period: 2024.03 – 2026.01
-role: UI/UX 디자인 리드 (Interactive View 콘셉트 설계 포함), 전시 콘셉트 설계·운영
+role: Interactive View UX 총괄, CES 전시 기획·디자인·현장 운영
 awards:
   - year: 2025
     name: Red Dot Design Award
@@ -18,16 +19,16 @@ coverImage:
     label: "사진: 뉴스1"
     url: https://image.news1.kr/system/photos/2025/2/4/7111723/high.jpg
 background:
-  problem: 기존 강자가 있는 빌딩 관리(BMS) 시장에 후발 주자로 들어가면서, 실제 공간을 정확하게 보여주는 확실한 차별점이 필요했습니다.
+  problem: 빌딩 운영자는 여러 층에 흩어진 기기 중 어떤 기기가 어느 공간에 있는지 어떻게 빠르게 찾을 수 있을까요?
   context:
     - title: 후발 주자
-      body: 빌딩 관리 시장에는 이미 자리 잡은 솔루션이 있어, 기능 목록만으로는 차별화가 어렵습니다. 건물을 실제 공간 그대로 정확하게 보여주고 그 위에서 바로 관리하는, 공간 중심의 차별화된 솔루션이 필요했습니다.
+      body: 기존 빌딩 관리 솔루션과 차별화하기 위해 운영자가 실제 건물 구조를 보면서 설비를 제어하는 방식에 주목했습니다.
     - title: 대규모 운영
       body: 빌딩 운영자는 많은 층과 공간, 많은 기기를 동시에 관리해야 합니다.
     - title: 이종 기기
       body: B2B IoT 기기와 B2C(SmartThings) 기기, 로봇, 선박, 차량까지 서로 다른 대상을 한곳에서 다뤄야 합니다.
 approach:
-  heading: B2C에서 검증한 공간 경험을 B2B 운영 효율에 맞게 재설계
+  heading: 가정용 지도를 빌딩 운영에 맞게 바꾼 편집과 필터 기능
   items:
     - title: 초기부터 참여
       body: SmartThings Pro 초기부터 참여해, B2C Map View 경험을 B2B로 확장하는 방향을 잡았습니다.
@@ -138,11 +139,11 @@ impact:
     - value: Red Dot
       label: 2025 Design Award
   results:
-    - 2024.11 SmartThings Pro 출시, Interactive View가 솔루션의 대표 차별화 기능으로 전면 배치
-    - CES 2025 SmartThings Pro·선박 부스 콘셉트·디자인 리드 및 운영, KIES 2025·AW 2025 전시 화면 설계
-    - AW 2025에서 빅웨이브로보틱스와 로봇 연동(SOLlink × SmartThings Pro) 시연
-    - SmartThings Pro와 기아 PV5 PBV 협업으로 모빌리티 연동 확장
-    - 2025 Red Dot Design Award (SmartThings Pro)
+    - 2024년 11월 SmartThings Pro가 출시되면서 Interactive View가 대표 기능으로 소개됐습니다.
+    - CES 2025에서 SmartThings Pro와 선박 부스의 기획·디자인·운영을 이끌고, KIES와 AW 전시 화면을 설계했습니다.
+    - AW 2025에서는 빅웨이브로보틱스와 함께 지도 위에서 로봇을 관리하는 과정을 시연했습니다.
+    - 기아 PV5와의 협업으로 차량까지 연동 범위를 넓혔습니다.
+    - SmartThings Pro가 2025 Red Dot Design Award를 수상했습니다.
 links:
   - label: 현대자동차그룹 — 기아 PV5와 SmartThings Pro
     url: https://www.hyundaimotorgroup.com/ko/story/CONT0000000000171331

@@ -4,9 +4,10 @@ group: featured
 theme: Spatial IoT
 title: SmartThings Map View
 subtitle: The smart home on a 3D floor plan
-summary: Proposed a SmartThings experience where you see and control devices on a 3D plan of your actual home instead of a list of icons — and launched it first for smart apartments.
+cardSummary: Automated 3D maps and device placement
+summary: I proposed and led the design of Map View. Residents can skip drawing their homes. SmartThings converts apartment plans into 3D maps and places devices in the right rooms automatically.
 period: 2023.01 – 2023.12
-role: UI/UX design lead (proposed and adopted as an advanced concept in 2022, then built)
+role: Concept author and UX lead for the app and builder integration
 awards:
   - year: 2024
     name: iF Design Award
@@ -19,7 +20,7 @@ coverImage:
     label: iF Design — SmartThings Map View
     url: https://ifdesign.com/en/winner-ranking/project/smartthings-map-view/644344
 background:
-  problem: With icon lists for device control, it was hard to grasp at a glance where devices are in the home and what state they're in.
+  problem: Device names rarely tell you which room to look in. Asking residents to draw their entire home would make setup harder.
   context:
     - title: Lists lose location
       body: When devices only appear in a list, you have to remember by name which device is in which room.
@@ -28,7 +29,7 @@ background:
     - title: The smart-apartment link
       body: Smart apartments already have floor plans and installed-device data that could be put to use.
 approach:
-  heading: From advanced concept to app launch
+  heading: Using builders’ floor plans and installation records to automate setup
   items:
     - title: 2022 concept proposed and adopted
       body: Proposed showing SmartThings on a 3D plan of the actual home, and the concept was adopted.
@@ -114,9 +115,9 @@ impact:
     - value: ~4 months
       label: Announced ahead of Amazon Alexa Map View
   results:
-    - The first IoT solution with automatic 2D→3D conversion and automatic device placement
-    - Announced for smart apartments on 2023.07.06, about four months ahead of Amazon Alexa's Map View (reported 2023.11.15)
-    - 2024 iF Design Award
+    - We automated both steps of setup, converting plans to 3D and placing devices by room.
+    - Samsung announced Map View for smart apartments on July 6, 2023, about four months before coverage of Alexa Map View.
+    - SmartThings Map View won a 2024 iF Design Award.
 links:
   - label: News1 — Map View for smart apartments (2023.07.06)
     url: https://www.news1.kr/photos/6086779

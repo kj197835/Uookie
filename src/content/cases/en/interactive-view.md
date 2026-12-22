@@ -4,9 +4,10 @@ group: featured
 theme: Spatial IoT
 title: SmartThings Pro Interactive View
 subtitle: B2B space management on a 3D floor plan
-summary: Designed the signature feature of SmartThings Pro — turning 2D building plans into 3D maps and managing IoT, robots, ships and even vehicles in one spatial view.
+cardSummary: Devices and occupancy on one 3D map
+summary: I led the design of Interactive View, a flagship feature of SmartThings Pro. Building operators can locate devices and check occupancy on the same 3D map.
 period: 2024.03 – 2026.01
-role: UI/UX design lead (including the Interactive View concept); exhibition concept and operation
+role: UX lead for Interactive View and exhibition design lead at CES
 awards:
   - year: 2025
     name: Red Dot Design Award
@@ -18,16 +19,16 @@ coverImage:
     label: "Photo: News1"
     url: https://image.news1.kr/system/photos/2025/2/4/7111723/high.jpg
 background:
-  problem: Entering the building-management (BMS) market as a latecomer against established players, we needed a clear differentiator that shows real spaces accurately.
+  problem: How can a building operator find a specific device in the right room across multiple floors?
   context:
     - title: A latecomer
-      body: Established solutions already own the building-management market, so a feature list alone can't differentiate. We needed a space-first solution that shows the building exactly as it is and lets you manage it right there.
+      body: To stand out in an established market, we focused on letting operators control equipment directly on a map of their building.
     - title: Operations at scale
       body: Building operators manage many floors, spaces and devices at once.
     - title: Mixed devices
       body: B2B IoT and B2C (SmartThings) devices, robots, ships and vehicles all have to be handled in one place.
 approach:
-  heading: Redesigning a spatial experience proven in B2C for B2B operations
+  heading: Adapting a home map for buildings with editing tools and filters
   items:
     - title: On board from the start
       body: Joined SmartThings Pro from its early days and set the direction of extending the B2C Map View experience to B2B.
@@ -138,11 +139,11 @@ impact:
     - value: Red Dot
       label: 2025 Design Award
   results:
-    - SmartThings Pro launched in 2024.11, with Interactive View front and center as its signature differentiator
-    - Led concept and design and ran the CES 2025 SmartThings Pro and ship booths; designed exhibition screens for KIES 2025 and AW 2025
-    - Robot integration (SOLlink × SmartThings Pro) showcased with Big Wave Robotics at AW 2025
-    - Mobility integration extended through the SmartThings Pro × Kia PV5 PBV partnership
-    - 2025 Red Dot Design Award (SmartThings Pro)
+    - SmartThings Pro launched in November 2024 with Interactive View as a flagship feature.
+    - I led the SmartThings Pro and ship exhibits at CES 2025 and designed demo screens for KIES and AW.
+    - At AW 2025, we demonstrated robot management on the map with Bigwave Robotics.
+    - A partnership with Kia extended the integration to the PV5 vehicle.
+    - SmartThings Pro won a 2025 Red Dot Design Award.
 links:
   - label: Hyundai Motor Group — Kia PV5 and SmartThings Pro
     url: https://www.hyundaimotorgroup.com/ko/story/CONT0000000000171331

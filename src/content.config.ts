@@ -70,6 +70,7 @@ const cases = defineCollection({
     title: z.string(),
     subtitle: z.string().optional(),
     summary: z.string(),
+    cardSummary: z.string().optional(),
     period: z.string(),
     role: z.string(),
     awards: z.array(z.object({ year: z.number(), name: z.string(), url: z.url().optional() })).default([]),

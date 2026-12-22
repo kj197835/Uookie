@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "이경준 — Principal UX Designer",
-    "description": "Designing with AI & for AI. GenAI UX, 공간 IoT·Digital Twin, UX 리서치를 이끄는 삼성전자 Principal UX Designer 이경준의 포트폴리오.",
+    "description": "삼성전자 Principal UX Designer 이경준의 포트폴리오. SmartThings Pro AI 챗봇 상용화, 삼성 최초 디지털 트윈 출시, 스마트 아파트 연동률 개선 사례를 소개합니다.",
     "logotype": "Home"
   },
   "nav": {
@@ -32,7 +32,7 @@
   },
   "work": {
     "title": "Work",
-    "intro": "엔지니어로 시작해 Mobile UX, B2B 신사업 리서치, 공간 UX를 거쳐 AI UX까지. 21년의 작업을 최신순으로 정리했습니다. 각 챕터는 앞 단계의 경험 위에 쌓였습니다.",
+    "intro": "삼성전자에서 소프트웨어를 개발한 9년과 UX를 설계한 12년을 아홉 프로젝트에 담았습니다. 각 사례에서 제가 맡은 결정과 출시 후 달라진 점을 소개합니다.",
     "viewAll": "전체 작업 보기",
     "viewCase": "케이스 보기",
     "period": "기간",
@@ -42,7 +42,7 @@
     "background": "배경 · 문제",
     "approach": "내 역할 · 접근",
     "design": "핵심 설계",
-    "impact": "결과 · 임팩트",
+    "impact": "성과와 적용 범위",
     "cover": "커버",
     "allWork": "전체 작업",
     "visualPending": "이미지·다이어그램 추가 예정",
@@ -61,10 +61,10 @@
     "numbers": "핵심 숫자",
     "selected": "대표 작업",
     "capabilities": "핵심 역량",
-    "capabilitiesLead": "네 가지 축으로 일합니다",
+    "capabilitiesLead": "제품과 사업으로 이어진 네 가지 설계 결정",
     "related": "관련 케이스",
     "career": "커리어 흐름",
-    "careerLead": "엔지니어에서 AI UX 리더까지, 21년",
+    "careerLead": "삼성전자 21년, 소프트웨어 개발 9년과 UX 12년",
     "recognition": "Recognition",
     "recognitionLead": "글로벌 디자인 어워드 6회+",
     "patentsLine": "등록 특허·GUI 디자인 13건+ · 출원 5건",
@@ -80,7 +80,7 @@
   "about": {
     "title": "About",
     "story": "스토리",
-    "storyLead": "복잡한 기술을, 누구나 쉽게 쓰는 경험으로",
+    "storyLead": "기기를 연결하는 기술에서, 사람이 쓰는 제품까지",
     "timeline": "경력 타임라인",
     "earlier": "초기 경력",
     "tools": "사용 툴",

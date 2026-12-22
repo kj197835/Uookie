@@ -2,14 +2,14 @@
 order: 7
 group: earlier
 theme: Mobile UX
-title: MDE · Connectivity · Voice UX
+title: Device Setup and Voice UX
 subtitle: Mobile division (MX)
-summary: Led the UX of 'Effortless Connection', MX's first Multi Device Experience concept built around Samsung Connect (SmartThings' forerunner) — making device connections easy for anyone.
+summary: I led UX for setting up a TV from a phone and pairing accessories with one tap. Samsung showcased the experience at CES 2018 and adopted it across its mobile lineup.
 coverVisual: mde-cover
 period: 2016.09 – 2018.09
-role: UX lead and UX/UI design
+role: UX lead for device connectivity, automatic setup and voice interactions
 background:
-  problem: Connecting devices gets harder as the number of devices grows — it had to become easy for anyone.
+  problem: Every new device had its own setup process. Could people use the phone they already knew to get started?
   context:
     - title: Setup was the top complaint
       body: As wearables, audio and IoT products multiplied, users found first connection (OOBE) and setup the most frustrating part.
@@ -18,7 +18,7 @@ background:
     - title: Wireless tech is hard
       body: Wireless technologies like Bluetooth, Wi-Fi and hotspot are unfamiliar to users, starting with their setting names.
 approach:
-  heading: Effortless Connection — Instant · Intuitive · Consistent
+  heading: Using a phone and a Samsung account to avoid repeated setup
   items:
     - title: MDE (2017.01–2018.01)
       body: "Led UX for MX's first Multi Device Experience concept: set up a TV from your phone; unbox an accessory and nearby Galaxy devices connect it in one tap. (Patent granted — BLE-based Adaptive Easy Pairing)"
@@ -65,7 +65,7 @@ impact:
         title: Accessory auto-connects
         sub: Done with one pop-up
   results:
-    - Chosen as the first MDE theme at CES 2018 and applied to all Samsung mobile products
-    - "Patent granted: BLE Advertisement-based Adaptive Easy Pairing (US10911920 · EP3639538 · KR 10-2301386)"
-    - "Patent filed: Connection Switching using cloud information (US 16/960,862)"
+    - Samsung chose Effortless Connection as its first multi-device theme at CES 2018 and adopted it across its mobile lineup.
+    - Adaptive Easy Pairing was patented in the US, Europe and Korea (US10911920 · EP3639538 · KR 10-2301386).
+    - We filed a US patent application for switching connections using cloud data (US 16/960,862).
 ---

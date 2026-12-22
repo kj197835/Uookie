@@ -4,7 +4,7 @@
     "id": "ai",
     "title": "AI UX & 디자인 자동화",
     "period": "2026.01 – 현재",
-    "bridge": "복잡해진 B2B 솔루션을 누구나 쉽게 쓰도록, 대화형 AI와 디자인 자동화로",
+    "bridge": "SmartThings Pro 챗봇을 상용화하고, 제품 요구사항으로 UI 가이드를 만드는 도구를 개발하고 있습니다.",
     "cases": ["genai"]
   },
   {
@@ -12,7 +12,7 @@
     "id": "b2b-spatial",
     "title": "B2B 공간 플랫폼 확장",
     "period": "2023.09 – 2026.01",
-    "bridge": "B2C Map View에서 검증한 공간 경험을 빌딩·단지·선박 운영으로 확장",
+    "bridge": "집 안 기기를 보여 주던 3D 지도를 빌딩 운영자가 설비와 재실 현황을 확인하는 도구로 확장했습니다.",
     "cases": ["interactive-view", "digital-twin"]
   },
   {
@@ -20,7 +20,7 @@
     "id": "spatial",
     "title": "공간 UX 고도화",
     "period": "2023.01 – 2023.12",
-    "bridge": "스마트 아파트 연동으로 쌓은 도면·기기 경험을, 목록 대신 3D 공간에서 보는 경험으로",
+    "bridge": "건설사가 보유한 도면과 기기 정보로 입주민이 직접 그릴 필요 없는 3D 지도를 만들었습니다.",
     "cases": ["map-view"]
   },
   {
@@ -28,7 +28,7 @@
     "id": "b2b-research",
     "title": "B2B 신사업 리서치 → 사업화",
     "period": "2018.09 – 2022.12",
-    "bridge": "기기 연결 경험을 바탕으로, SmartThings를 B2B로 넓힐 기회를 리서치로 찾고 사업화",
+    "bridge": "한미 리서치로 스마트 아파트 사업 기회를 찾고, 입주민 조사로 첫 연결 과정을 개선했습니다.",
     "cases": ["apartment-research", "b2b-iot-research"]
   },
   {
@@ -36,7 +36,7 @@
     "id": "mobile",
     "title": "Mobile UX",
     "period": "2014.04 – 2018.09",
-    "bridge": "기술을 깊이 아는 엔지니어에서, 그 기술을 쓰는 사람의 경험을 설계하는 UX로",
+    "bridge": "갤럭시의 화면 내비게이션과 휴대폰으로 TV를 설정하는 과정을 설계했습니다.",
     "cases": ["mde", "advanced-ux"]
   },
   {
@@ -44,7 +44,7 @@
     "id": "engineering",
     "title": "Engineering",
     "period": "2005.02 – 2014.03",
-    "bridge": "통신·시스템·SIM/eSIM 개발로 기술의 깊이를 쌓은 출발점",
+    "bridge": "6개국에서 통신 소프트웨어를 검증하고 미국 Sprint와 삼성 최초의 eSIM 구현을 주도했습니다.",
     "cases": ["engineer"]
   }
 ]

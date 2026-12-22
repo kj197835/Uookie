@@ -412,6 +412,12 @@ const impactTone = designs.length % 2 === 0 ? 'default' : 'alt';
     justify-items: start;
   }
 
+  @media screen and (min-width: 1024px) {
+    .cover__eyebrow:has(:global(.cover__badges)) {
+      margin-bottom: calc(6 * var(--px));
+    }
+  }
+
   .cover__chapter {
     align-self: flex-start;
     color: var(--color-muted);
