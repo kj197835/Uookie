@@ -73,25 +73,14 @@ svg {
   height: auto;
 }
 
-/* Latin faces come first so mixed-language headings retain both typefaces. */
-h1,
+.section[data-kind="cover"] h1,
 h2:not(.eyebrow),
-.case-card__title,
-.hero__tagline,
-.og__tagline {
-  font-family: var(--font-family-display);
+.case-card__title {
   font-weight: var(--font-weight-semibold);
 }
 
-html:lang(en) :is(h1, h2:not(.eyebrow), .case-card__title),
-.hero__tagline,
-.og__tagline {
+.hero__tagline {
   font-weight: var(--font-weight-medium);
-}
-
-/* Keep each diagram in one family, matching the editable SVG export. */
-html:lang(ko) svg text {
-  font-family: var(--font-family-korean);
 }
 
 svg text {

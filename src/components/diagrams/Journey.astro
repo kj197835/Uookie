@@ -44,18 +44,18 @@ const H = y - GAP + 4;
   {
     layout.map((g) => (
       <g id={`journey-group-${g.gi + 1}`} class:list={['group', g.gi > 0 && 'group--after']}>
-        <text class="group__title" x={X - 8} y={g.header.y} font-family="Pretendard, system-ui, sans-serif">
+        <text class="group__title" x={X - 8} y={g.header.y}>
           {g.title}
         </text>
         <line class="spine" x1={X} y1={g.top} x2={X} y2={g.bottom} />
         {g.steps.map((s) => (
           <g class="step">
             <circle class="node" cx={X} cy={s.cy} r="7" />
-            <text class="step__label" x={X + 24} y={s.cy + 7} font-family="Pretendard, system-ui, sans-serif">
+            <text class="step__label" x={X + 24} y={s.cy + 7}>
               {s.label}
             </text>
             {s.sub && (
-              <text class="step__sub" x={X + 24} y={s.cy + 29} font-family="Pretendard, system-ui, sans-serif">
+              <text class="step__sub" x={X + 24} y={s.cy + 29}>
                 {s.sub}
               </text>
             )}

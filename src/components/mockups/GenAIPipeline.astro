@@ -17,7 +17,7 @@ const sparkle = (cx: number, cy: number, s: number) =>
   `M${cx} ${cy - s} Q${cx} ${cy} ${cx + s} ${cy} Q${cx} ${cy} ${cx} ${cy + s} Q${cx} ${cy} ${cx - s} ${cy} Q${cx} ${cy} ${cx} ${cy - s}Z`;
 ---
 
-<svg class="mock" viewBox="0 0 640 400" role="img" aria-label={v.label} xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, system-ui, sans-serif">
+<svg class="mock" viewBox="0 0 640 400" role="img" aria-label={v.label} xmlns="http://www.w3.org/2000/svg">
   <!-- PRD sources -->
   <text class="label" x="10" y="26">{v.sourcesTitle}</text>
   <g id="prd-confluence">
@@ -125,7 +125,7 @@ const sparkle = (cx: number, cy: number, s: number) =>
   .screen { fill: var(--s-bg); stroke: var(--s-line); }
   .s-strong { fill: var(--s-navy); font-weight: 700; }
   .s-muted { fill: var(--s-muted); }
-  .s-code { fill: var(--s-navy); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .s-code { fill: var(--s-navy); }
   .s-line-fill { fill: var(--s-line); }
   .s-line-strong { fill: var(--s-navy); }
   .s-ticket { fill: var(--s-soft); stroke: var(--s-accent); }
@@ -136,7 +136,7 @@ const sparkle = (cx: number, cy: number, s: number) =>
   .s-tile { fill: var(--s-alt); }
 
   .spec { fill: none; stroke: #d9822b; stroke-width: 1; }
-  .spec-text { fill: #b86a1c; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .spec-text { fill: #b86a1c; }
 
   .agent { fill: var(--s-navy); }
   .agent-halo { fill: none; stroke: var(--color-accent); stroke-width: 1; stroke-dasharray: 3 4; }
