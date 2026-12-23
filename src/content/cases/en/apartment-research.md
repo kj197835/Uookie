@@ -38,20 +38,20 @@ approach:
 design:
   - label: Research design
     layout: wide
-    heading: 1st pilot → 2nd usability study — six-step mixed methods
+    heading: Six steps from pilot to usability study
     visual:
       id: apt-research-process
       diagram: apt-research-process
       description: The six-step procedure of the second usability study, improved after the pilot (same at all three complexes)
     points:
-      - title: Designed from recruitment
-        body: Recruited via a management-office-approved notice, screener and quotas.
-      - title: Let them really use it
-        body: Five tasks over three days after sign-up — control, alerts, modes, automation, family invites.
-      - title: Survey → FGD → visits
-        body: Selected from the survey (~30 homes per site) into focus groups (2 × 4 homes), then home visits.
+      - title: Resident recruitment
+        body: We used an approved notice, screening and quotas.
+      - title: Three days, five tasks
+        body: Tasks covered controls, alerts, modes, automation and family invites.
+      - title: Survey to home visits
+        body: We surveyed ~30 households per site, then ran two groups of four.
       - title: A repeatable process
-        body: Established it as a repeatable research process that works the same way at all three complexes.
+        body: We repeated the same steps at all three sites.
   - label: Insight → improvement
     heading: Simpler setup and ready-to-use routines
     visual:

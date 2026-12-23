@@ -3,7 +3,7 @@
  * Opens every built case page (KO/EN) in light mode and saves each code-drawn diagram
  * ([data-diagram] svg[role=img], see CasePage.astro) as a standalone, Figma-ready SVG:
  * computed styles are baked in as attributes (CSS variables and color-mix resolved to real colors),
- * text stays <text> with font-family="Pretendard", classes and style attributes are removed.
+ * text stays <text> with the language-specific diagram font, classes and style attributes are removed.
  * Output: export/svg/<lang>/<case>--<key>.svg + export/svg/index.md
  */
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -19,7 +19,7 @@ rmSync(outDir, { recursive: true, force: true });
 
 const preview = await startPreview();
 const browser = await chromium.launch();
-const index: string[] = ['# Figma용 다이어그램 SVG', '', 'Figma 캔버스에 파일을 끌어다 놓으면 편집 가능한 벡터·텍스트 레이어가 됩니다. 글꼴은 Pretendard(로컬 설치 필요).', ''];
+const index: string[] = ['# Figma용 다이어그램 SVG', '', 'Figma 캔버스에 파일을 끌어다 놓으면 편집 가능한 벡터·텍스트 레이어가 됩니다. 한글은 Pretendard, 영문은 DM Sans를 설치하세요.', ''];
 const counts: Record<string, number> = {};
 try {
   const context = await browser.newContext({ colorScheme: 'light', viewport: { width: 1600, height: 1000 } });
@@ -76,8 +76,9 @@ try {
               if (a.name === 'class' || a.name === 'style' || a.name.startsWith('data-astro') || a.name === 'font-family') target.removeAttribute(a.name);
             }
           });
-          clone.querySelectorAll('text, tspan').forEach((t) => t.setAttribute('font-family', 'Pretendard'));
-          clone.setAttribute('font-family', 'Pretendard');
+          const font = document.documentElement.lang === 'en' ? 'DM Sans' : 'Pretendard';
+          clone.querySelectorAll('text, tspan').forEach((t) => t.setAttribute('font-family', font));
+          clone.setAttribute('font-family', font);
           clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
           const vb = clone.viewBox.baseVal;
           if (vb && vb.width) {
@@ -115,11 +116,12 @@ try {
       '이 폴더는 `npm run export-svg`(SVG)와 `npm run tokens`(토큰)가 만듭니다. 직접 고치지 말고 다시 생성하세요.',
       '',
       '## 1. 다이어그램 SVG — `svg/ko`, `svg/en`',
-      '1. PC에 **Pretendard** 글꼴을 설치합니다 (없으면 Figma가 다른 글꼴로 바꿉니다).',
+      '1. PC에 **Pretendard, DM Sans** 글꼴을 설치합니다 (없으면 Figma가 다른 글꼴로 바꿉니다).',
       '2. SVG 파일을 Figma 캔버스에 끌어다 놓습니다. 도형·선·글자가 각각 편집 가능한 레이어가 됩니다.',
       '3. 파일 목록과 설명은 `svg/index.md`.',
       '',
       '## 2. 디자인 토큰 — `tokens/light.tokens.json`, `tokens/dark.tokens.json`',
+      '- 제목은 Hahmlet과 Lora, 본문은 Pretendard와 DM Sans를 사용합니다.',
       '- W3C DTCG 형식 (색·글자 크기·간격·굵기·모서리 등). 라이트/다크 모드별로 값이 풀려 있습니다.',
       '- **Tokens Studio for Figma** 플러그인: Tools → Load from file로 두 파일을 각각 `light`, `dark` 세트로 불러온 뒤, Styles & Variables → Export to Figma로 Variables를 만듭니다.',
       '- `tokens.json`은 원본 전체(다크 값은 `$extensions.mode.dark`)입니다.',

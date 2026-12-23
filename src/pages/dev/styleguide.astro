@@ -31,13 +31,13 @@ const type = ['display', 'h1', 'h2', 'h3', 'body', 'small', 'caption'] as const;
   </Section>
 
   <Section kind="content" label="Type" tone="alt" pdf="none">
-    <p class="eyebrow">Pretendard · scales with the 16:9 page</p>
+    <p class="eyebrow">Hahmlet + Lora · Pretendard + DM Sans · scales with the 16:9 page</p>
     <div class="stack" style="margin-top:var(--gap)">
       {
         type.map((name) => (
           <div class="type-row">
             <span class="t-caption">{name} · {tokens.size[name].$value}</span>
-            <p class={`t-${name}`}>디자인으로 복잡한 기술을 쉽게 — Designing with AI & for AI</p>
+            <p class:list={[`t-${name}`, { display: ['display', 'h1', 'h2'].includes(name) }]}>디자인으로 복잡한 기술을 쉽게 — Designing with AI & for AI</p>
           </div>
         ))
       }
@@ -60,6 +60,7 @@ const type = ['display', 'h1', 'h2', 'h3', 'body', 'small', 'caption'] as const;
 </BaseLayout>
 
 <style>
+  .display { font-family: var(--font-family-display); font-weight: var(--font-weight-semibold); }
   .swatches {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(calc(150 * var(--px)), 1fr));

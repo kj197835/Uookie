@@ -73,7 +73,7 @@
 }
 
 /* Type helpers (scale with the page) */
-.t-display { font-size: var(--fs-display); line-height: 1.1; letter-spacing: -0.03em; }
+.t-display { font-size: var(--fs-display); line-height: 1.1; letter-spacing: -0.018em; }
 .t-h1 { font-size: var(--fs-h1); line-height: 1.2; }
 .t-h2 { font-size: var(--fs-h2); line-height: 1.25; }
 .t-h3 { font-size: var(--fs-h3); line-height: 1.35; }
